@@ -29,7 +29,11 @@ O **`projetoerp`** centraliza e relaciona os principais fluxos de uma empresa em
 A modelagem conceitual e lógica foi construída no MySQL Workbench (`DER.mwb`) garantindo o correto mapeamento de chaves primárias (PK), chaves estrangeiras (FK) e cardinalidades.
 
 > 📸 
+<<<<<<< Updated upstream
 ![Diagrama EER do Projeto ERP](SchemaERP.png)
+=======
+![Diagrama EER do Projeto ERP]("Github\ProjectERP\Project_DataBase-ERP\SchemaERP")
+>>>>>>> Stashed changes
 
 ---
 
