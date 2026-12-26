@@ -30,7 +30,7 @@ A modelagem conceitual e lógica foi construída no MySQL Workbench (`DER.mwb`) 
 
 > 📸 
 <<<<<<< Updated upstream
-![Diagrama EER do Projeto ERP](SchemaERP.png)
+![Diagrama ER](docs/diagrama-er.png)
 =======
 ![Diagrama EER do Projeto ERP]("Github\ProjectERP\Project_DataBase-ERP\SchemaERP")
 >>>>>>> Stashed changes
