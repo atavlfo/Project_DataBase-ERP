@@ -30,9 +30,9 @@ A modelagem conceitual e lógica foi construída no MySQL Workbench (`DER.mwb`) 
 
 > 📸 
 <<<<<<< Updated upstream
-![Diagrama ER](docs/diagrama-er.png)
+![Diagrama ER](docs/diagrama_er.png)
 =======
-![Diagrama ER](docs/diagrama-er.png)
+![Diagrama ER](docs/diagrama_er.png)
 >>>>>>> Stashed changes
 
 ---
